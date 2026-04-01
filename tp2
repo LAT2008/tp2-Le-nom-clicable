@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mon emploi du temps </title>
+    </head>
+    <style>
+        table{
+            width:100%;
+            border-collapse: collapse;
+        }
+        th {
+            background-color: #d9d9d9;
+        }
+        th,td{
+            border:1px solid black;
+            padding: 8px;
+            text-align:center;
+            font-size: 13px;
+        }
+    </style>
+    <body>
+        <h2>Emploi du temps  "povisoire" __IAIL - s2</h2>
+        <table border="1">
+            <tr>
+            <th></th>
+            <th>9:00-10:30</th>
+            <th>10:30-12:00</th>
+            <th>12:15-13:45</th>
+            <th>13:45-15:15</th>
+            <th>15:30-17:00</th>
+            <th>17:30-18:00</th>
+            </tr>
+            <tr>
+                <td bgcolor="gray">Lundi</td>
+                <td>programmation python 2<br><a href="message_prof.html">Prof M.laraqui</a><br>cours-Amphi A</td>
+                <td>algorithme et programmation C2 <br> <a href="message_prof.html">Prof h.oudani</a><br>cours-Amphi A</td>
+                <td></td>
+                <td>algorithme et programation C2 <br><span style="color:red;">TD/TP GRP1 salle P2</span><br><a href="message_prof.html">Prof h.oudani </a></td>
+                <td>programmation et python 2<br><span style="color:red;">TD/TP GRP3 salle P2</span><br><a href="message_prof.html">Pof A.elouardi </a></td>
+                <td>programmation et python 2<br><span style="color:red;">TD/TP GRP2 salle P2</span><br><a href="message_prof.html">Pof A.elouardi</a></td>
+            </tr>
+            <tr> 
+                <td bgcolor="gray">Mardi</td>
+                <td>programmation et python 2<br><span style="color:red;">TD/TP GRP1 salle P2</span><br><a href="message_Pof.html">A.elouardi </a></td>
+                <td></td>  
+                <td>digital skills & intelligence artificelle <br>cours-Amphi A<br><a href="message_prof.html">Prof A.elouardi</a> </td>
+                <td>digital skills & intelligence artificelle <br>TD/TP<br><a href="message_prof.html">Prof A.elouardi</a></td>
+                <td></td>
+                <td></td>
+            
+            </tr> 
+            <tr>
+                <td bgcolor="gray">Mercredi</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>algorithme et programmation C2 <br><span style="color:red;">TD/TP GRP2 salle P2</span><br><a href="message_prof.html">Prof H.oudani</a></td>
+                <td>Algébre 2 TD-Amphi A<br><a href="message_prof.html">Prof I.Boutaayamo</a></td>
+                <td>Analyse 2 TD-amphi A <br><a href="message_prof.html">Prof A.Hadri</a></td>
+            </tr>
+            <tr>
+                <td bgcolor="gray">Jeudi</td>
+                <td>Traitement du signal <br>Cours - Amphi A<br><a href="message_prof.html">Prof H.Azzahhafi</a></td>
+                <td>Traitement du signal<br>TD - Amphi A <br><a href="message_prof.html">Prof H. Azzahhafi</a></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td bgcolor="gray">Vendredi</td>
+                <td>Algebre 2<br>cours - Amphi C<br><a href="message_prof.html">Prof I.Boutaayamo</a></td>
+                <td>Analyse 2<br>cours - Amphi C<br> <a href="message_prof.html">Prof A.Hadri</a></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td bgcolor="gray">Samedi</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>programmation Web 1<br><span style="color:red;">TD/TP G2 - salle P2</span><br><a href="message_prof.html">Prof A.Hakim </a></td>
+                <td>Programmation Web 1<br>cours - salle P1<br><a href="message_prof.html">Prof K.Omari</a></td>
+                <td>programmation Web 1<br><span style="color:red;">TD/TP G2 - salle P2</span><br><a href="message_prof.html">Prof K.Omari</a></td>
+            </tr>
+        </table>
+    </body>
+</html>            
